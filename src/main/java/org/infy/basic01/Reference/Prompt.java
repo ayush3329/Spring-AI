@@ -19,7 +19,7 @@ public class Prompt {
     }
 
 //    IMPORTANT
-    public Prompt augmentUserMessage(String newText) { /* returns a NEW Prompt, user msg swapped */ }
+//    public Prompt augmentUserMessage(String newText) { /* returns a NEW Prompt, user msg swapped */ }
 
     public Prompt(){
         this.messages = new ArrayList<>();

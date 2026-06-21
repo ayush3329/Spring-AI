@@ -1,4 +1,4 @@
-package org.infy.basic01.Advisors;
+package org.infy.basic01.Advisors.CallAdvisor;
 
 import org.springframework.ai.chat.client.ChatClientRequest;
 import org.springframework.ai.chat.client.ChatClientResponse;
@@ -6,7 +6,7 @@ import org.springframework.ai.chat.client.advisor.api.CallAdvisor;
 import org.springframework.ai.chat.client.advisor.api.CallAdvisorChain;
 
 
-public class CustomMemoryAdvisor implements CallAdvisor {
+public class CustomCallAdvisor implements CallAdvisor {
 
 
     public ChatClientResponse adviseCall(ChatClientRequest chatClientRequest, CallAdvisorChain callAdvisorChain){
