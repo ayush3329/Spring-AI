@@ -1,0 +1,34 @@
+server:
+  port: 5000
+spring:
+  application:
+    name: basic01
+  ai:
+    openai:
+      api-key: ${GITHUB_TOKEN}
+      base-url: https://models.github.ai
+#      Chat Model Configuration
+      chat:
+        completions-path: /inference/chat/completions
+        options:
+          model: openai/gpt-4.1
+          http-headers:
+            Accept: application/vnd.github+json
+            X-GitHub-Api-Version: "2022-11-28"
+#            Embedding model configuration
+      embedding:
+        embeddings-path: /inference/embeddings
+        options:
+          model: openai/text-embedding-3-small
+          http-headers:
+            Accept: application/vnd.github+json
+            X-GitHub-Api-Version: "2022-11-28"
+logging:
+  level:
+    org:
+      springframework:
+        ai:
+          chat:
+            client:
+              advisor:
+                SimpleLoggerAdvisor: DEBUG
